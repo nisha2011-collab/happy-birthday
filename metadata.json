@@ -1,0 +1,6 @@
+{
+  "name": "For Potti — Birthday Surprise",
+  "description": "A warm, interactive birthday celebration page for Potti with glowing golden fairy lights, botanical accents, birthday notes, an interactive cake with friends, music, and a heartfelt Telugu letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
